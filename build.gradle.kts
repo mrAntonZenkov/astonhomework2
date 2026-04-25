@@ -15,6 +15,8 @@ dependencies {
     implementation("org.postgresql:postgresql:42.7.9")
     implementation("org.slf4j:slf4j-api:2.0.17")
 
+    testImplementation("org.mockito:mockito-core:5.11.0")
+    testImplementation("org.mockito:mockito-junit-jupiter:5.11.0")
     testImplementation(platform("org.junit:junit-bom:5.9.1"))
     testImplementation("org.junit.jupiter:junit-jupiter")
 }
